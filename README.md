@@ -72,7 +72,7 @@ terraform-enterprise/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Heydevopsproductbased/terraform-enterprise.git
+git clone https://github.com/priyanka-sre/terraform-enterprise.git
 cd terraform-enterprise
 
 # Login to Azure
